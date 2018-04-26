@@ -1,4 +1,5 @@
 Parameters: window_sequence, window_size, merging_error, max_groups, bp_map, window_anchor_gens, blockinfo_mode, at_least_one, multi_window_mode, blockinfo_mode_na, na_snp_weight, na_seq_weight, actual_snp_weight
+
 On default settings the windows of the dataset are of equal length (window_size) and in every window the same number of errors (merging_error) are allowed. Those can be changed flexible. If one wants a different structure one can manually enter all windows of the dataset via the parameter window_sequence.  To include the position in base pairs one has to enter the position of each SNP via the parameter bp_map.
 Since the manual input can be tiring we offer additional possibility to generate a window_sequence. The parameter max_groups can be used to set the window boundaries to make sure there is a maximum number of variants in each window (Next window starts whenever the previous block would have more variants than max_groups otherwise). 
 When the physical position of each gene is known one can use these boundaries to create the window_sequence via the parameter window_anchor_gens (currently only non-overlapping gens!).
