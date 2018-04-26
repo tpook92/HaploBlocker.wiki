@@ -1,2 +1,2 @@
-Parameters: prefilter, maf, equal_remove
+Parameters: prefilter, maf, equal_remove \\
 Before the actual algorithm is performed one can remove non-informative SNPs of the dataset. Those are SNP with a low frequency (minimum minor-allele-frequency) with the parameter maf and all SNPs which are the same as the previous one with the parameter equal_remove. On default setting no filtering is done and it has to be activated via the parameter prefilter.
