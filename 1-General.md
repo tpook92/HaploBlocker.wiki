@@ -2,12 +2,12 @@ HaploBlocker is an R-package to compute a haplotype block library according to o
 
 Table of Content
 1.	General
-2.	[https://github.com/tpook92/HaploBlocker/wiki/2-Installation](https://github.com/tpook92/HaploBlocker/wiki/2-Installation) 
-3.	Parameters of the main function
-4.	Example Inputs
-5.	Outputs
-6.	Data Availability
-7.	Functions for later analysis
+2.	[Installation](https://github.com/tpook92/HaploBlocker/wiki/2-Installation) 
+3.	[Parameters of the main function](https://github.com/tpook92/HaploBlocker/wiki/3-Parameters-of-the-main-function)
+4.	[Example Inputs](https://github.com/tpook92/HaploBlocker/wiki/4-Example-inputs)
+5.	[Outputs](https://github.com/tpook92/HaploBlocker/wiki/5-Output)
+6.	[Data Availability](https://github.com/tpook92/HaploBlocker/wiki/6-Data-Availability)
+7.	[Functions for later analysis](https://github.com/tpook92/HaploBlocker/wiki/7-Functions-for-later-analysis)
 
 The main function of the package is block_calculation and the only mandatory input of the function is a dataset (parameter: dhm) containing haplotypes: 
 
