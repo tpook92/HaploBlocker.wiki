@@ -2,7 +2,7 @@ HaploBlocker is an R-package to compute a haplotype block library according to o
 
 Table of Content
 1.	General
-2.	[[https://github.com/tpook92/HaploBlocker/wiki/2-Installation|Installation]] 
+2.	[https://github.com/tpook92/HaploBlocker/wiki/2-Installation](Installation) 
 3.	Parameters of the main function
 4.	Example Inputs
 5.	Outputs
