@@ -36,5 +36,5 @@ plot_block(blocklist, type=”snp”, orientation=”snp”, include=TRUE, indi=
 Generate a graphical representation of the blocklist. Use type to select scaling of the x-axis (“bp”, “snp”, “window”). To sort haplotypes use the parameter orientation – To align against blocks in set it to “front”, “mid” or “back”. We recommend to align against a location in SNP. On default the middle of the dataset is used but can be manually set using snp_ori. For ordering haplotypes only the adjacent max_step blocks are considered – 500 should be enough for all applications. Instead of using our sorting algorithm one can import the order of haplotypes using import_order (or export using export_order=TRUE).
 Only those blocks are displayed with at least min_to_plot haplotypes in it. To show overlap blocks are shown with a low color intensity.
 
-[[https://github.com/tpook92/HaploBlocker/blob/master/Figure/Fig7_plot.png]]
+[[https://github.com/tpook92/HaploBlocker/blob/master/Figure/Fig9_plot.png]]
 
