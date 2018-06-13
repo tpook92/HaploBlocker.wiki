@@ -1,0 +1,10 @@
+In the following we will discuss the parameters to change the structure of the output according to the step they are occurring in the algorithm. For example inputs we refer to the section afterwards. As default settings are chosen to work for most dataset but still perform fast we recommend the usage of our adaptive mode (adaptive_mode=TRUE) when wanting to create a haplotype library without majorly modifying parameters and no computationally intensive datasets.
+
+step 0 - Prefilters
+Step 1 - Cluster-building
+Step 2 - Cluster-merging
+Step 3 - Block-identification
+Step 4 - Block-filtering
+Step 5 - Block-extending
+Step 6 - Off-variant-identification (optional)
+No-Step: Performance parameters - computation time
