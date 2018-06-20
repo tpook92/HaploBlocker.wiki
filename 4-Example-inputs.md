@@ -64,3 +64,6 @@
 * Sets window_size = c(5,10,20,50) and
 * Target_coverage = 0.9
 * developer_mode	FALSE	TRUE
+* off_node_minimum_blocklength	10	Natural number (1,2,3,…)
+* off_node_minimum_blocksize	5	Natural number (1,2,3,…)
+
